@@ -1,0 +1,41 @@
+{
+  "colorPalette": "electric-blue",
+  "axiTheme": "default",
+  "glass": false,
+  "glassSurfaces": false,
+  "generator": {
+    "app": "axibridge",
+    "version": "3.37.0"
+  },
+  "entries": [
+    {
+      "id": "20261229-230844-035f",
+      "title": "Owlocution Lessons",
+      "commanders": [
+        "Owlocution Lessons"
+      ],
+      "guild": {
+        "id": "76454A63-00FA-482D-837D-C419C28C6AED",
+        "name": "Frustrating All The Experts",
+        "tag": "FATE"
+      },
+      "dateStart": "2026-12-30T04:08:44.000Z",
+      "dateEnd": "2026-12-30T05:26:56.150Z",
+      "dateLabel": "12/29/2026, 11:08:44 PM - 12/30/2026, 12:26:56 AM",
+      "url": "https://mezzmurr.github.io/WvW-Logs/?report=20261229-230844-035f",
+      "publishedBy": "MezzMurr",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 27,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 34,
+        "avgEnemySize": 51
+      }
+    }
+  ]
+}

@@ -9,6 +9,36 @@
   },
   "entries": [
     {
+      "id": "20261231-011158-z61r",
+      "title": "Tilted Illusion, Tilted Valor",
+      "commanders": [
+        "Tilted Illusion",
+        "Tilted Valor"
+      ],
+      "guild": {
+        "id": "70080048-04C5-E911-81AA-D66D0E22CAB6",
+        "name": "Battery Operated Boyfriends",
+        "tag": "BOB"
+      },
+      "dateStart": "2026-12-31T06:11:58.000Z",
+      "dateEnd": "2026-12-31T07:00:57.131Z",
+      "dateLabel": "12/31/2026, 1:11:58 AM - 12/31/2026, 2:00:57 AM",
+      "url": "https://mezzmurr.github.io/WvW-Logs/?report=20261231-011158-z61r",
+      "publishedBy": "MezzMurr",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 17,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 8,
+        "avgEnemySize": 50
+      }
+    },
+    {
       "id": "20261230-223639-33sw",
       "title": "Dohpish",
       "commanders": [

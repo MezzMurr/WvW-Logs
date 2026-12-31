@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.37.0"
+    "version": "3.37.1"
   },
   "entries": [
+    {
+      "id": "20261230-223639-33sw",
+      "title": "Dohpish",
+      "commanders": [
+        "Dohpish"
+      ],
+      "guild": {
+        "id": "F4609D7E-D4D8-F111-BB23-12CF7DDA4ADF",
+        "name": "Dopies Tower",
+        "tag": "DPTW"
+      },
+      "dateStart": "2026-12-31T03:36:39.000Z",
+      "dateEnd": "2026-12-31T04:15:14.125Z",
+      "dateLabel": "12/30/2026, 10:36:39 PM - 12/30/2026, 11:15:14 PM",
+      "url": "https://mezzmurr.github.io/WvW-Logs/?report=20261230-223639-33sw",
+      "publishedBy": "MezzMurr",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Blue Borderlands",
+            "value": 40,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 6,
+        "avgEnemySize": 29
+      }
+    },
     {
       "id": "20261229-230844-035f",
       "title": "Owlocution Lessons",

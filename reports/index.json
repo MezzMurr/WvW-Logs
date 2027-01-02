@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20270101-211018-ozli",
+      "title": "Do Pie",
+      "commanders": [
+        "Do Pie"
+      ],
+      "guild": {
+        "id": "F4609D7E-D4D8-F111-BB23-12CF7DDA4ADF",
+        "name": "Dopies Tower",
+        "tag": "DPTW"
+      },
+      "dateStart": "2027-01-02T02:10:18.000Z",
+      "dateEnd": "2027-01-02T03:00:37.311Z",
+      "dateLabel": "1/1/2027, 9:10:18 PM - 1/1/2027, 10:00:37 PM",
+      "url": "https://mezzmurr.github.io/WvW-Logs/?report=20270101-211018-ozli",
+      "publishedBy": "MezzMurr",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 46,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 5,
+        "avgEnemySize": 50
+      }
+    },
+    {
       "id": "20261231-011158-z61r",
       "title": "Tilted Illusion, Tilted Valor",
       "commanders": [
